@@ -1,10 +1,12 @@
 # ResumeIQ - Intelligent Resume Analysis Platform
 
-ResumeIQ is a Streamlit web app that analyses a PDF resume with Python and basic NLP. It detects skills,
-compares them with a chosen career field, scores the resume with **transparent rules**, shows important
-keywords, exports reports, and feeds a Power BI dashboard through anonymised CSV files.
+ResumeIQ analyses a PDF resume with Python and NLP. It extracts the text, detects skills and resume sections, compares the skills with a target career field, scores the resume with seven transparent rules and highlights important keywords with TF-IDF. Anonymised results can be exported as CSV files for a Power BI dashboard.
 
-> The quality score is a simple rule-based score. It is **not** an official ATS score and **not** a hiring
+**Live demo:** https://resumeiq-86cxsj5dnbywsuuhg5ubic.streamlit.app/
+Click "Continue as guest" and try the sample resumes in the `sample_data` folder.
+
+> The quality score is a rule-based checklist, not an ATS score or a hiring prediction.
+
 > probability. "Not detected" skills only mean the skill was not found in the resume text.
 
 ## Features
