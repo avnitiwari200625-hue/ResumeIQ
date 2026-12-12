@@ -1,0 +1,18 @@
+{
+  "Data Science": {
+    "core": ["Python", "SQL", "Pandas", "NumPy", "Statistics", "Data Visualization", "Machine Learning", "Scikit-learn", "Data Cleaning", "EDA"],
+    "good_to_have": ["Matplotlib", "Seaborn", "Power BI", "Tableau", "Excel", "Jupyter", "TensorFlow", "Git", "Feature Engineering", "Communication"]
+  },
+  "Machine Learning": {
+    "core": ["Python", "Machine Learning", "Scikit-learn", "Pandas", "NumPy", "Deep Learning", "TensorFlow", "PyTorch", "Statistics", "Feature Engineering"],
+    "good_to_have": ["Keras", "NLP", "Computer Vision", "XGBoost", "Docker", "Git", "Jupyter", "Matplotlib", "Google Colab", "Problem Solving"]
+  },
+  "Web Development": {
+    "core": ["HTML", "CSS", "JavaScript", "React", "Node.js", "REST API", "Git", "MongoDB"],
+    "good_to_have": ["TypeScript", "Express.js", "Bootstrap", "Tailwind CSS", "MySQL", "PostgreSQL", "Docker", "Next.js", "Postman", "Teamwork"]
+  },
+  "Python Development": {
+    "core": ["Python", "Django", "Flask", "FastAPI", "SQL", "Git", "REST API", "Linux"],
+    "good_to_have": ["PostgreSQL", "MySQL", "SQLite", "Docker", "MongoDB", "Pandas", "Bash", "CI/CD", "AWS", "Problem Solving"]
+  }
+}

@@ -1,0 +1,91 @@
+analysis_id,keyword,tfidf_score,frequency
+9fee0362,data,1.26,8
+9fee0362,cgpa,1.0,1
+9fee0362,sql,0.816,3
+9fee0362,science,0.768,4
+9fee0362,python,0.764,3
+9fee0362,learning,0.683,3
+9fee0362,machine,0.683,3
+9fee0362,machine learning,0.683,3
+9fee0362,pandas,0.61,3
+9fee0362,analytics,0.574,2
+9fee0362,dashboard,0.567,2
+9fee0362,bi,0.555,2
+9fee0362,power,0.555,2
+9fee0362,power bi,0.555,2
+9fee0362,sales,0.553,2
+62613a45,data,1.26,8
+62613a45,cgpa,1.0,1
+62613a45,sql,0.816,3
+62613a45,science,0.768,4
+62613a45,python,0.764,3
+62613a45,learning,0.683,3
+62613a45,machine,0.683,3
+62613a45,machine learning,0.683,3
+62613a45,pandas,0.61,3
+62613a45,analytics,0.574,2
+62613a45,dashboard,0.567,2
+62613a45,bi,0.555,2
+62613a45,power,0.555,2
+62613a45,power bi,0.555,2
+62613a45,sales,0.553,2
+93f475f0,website,0.938,4
+93f475f0,node.js,0.689,3
+93f475f0,portfolio,0.644,2
+93f475f0,portfolio website,0.644,2
+93f475f0,worked,0.592,2
+93f475f0,bookstore,0.542,2
+93f475f0,css,0.514,2
+93f475f0,css javascript,0.514,2
+93f475f0,html,0.514,2
+93f475f0,html css,0.514,2
+93f475f0,javascript,0.514,2
+93f475f0,git,0.513,2
+93f475f0,mongodb,0.494,2
+93f475f0,react,0.494,2
+93f475f0,react node.js,0.494,2
+bee942f1,website,0.938,4
+bee942f1,node.js,0.689,3
+bee942f1,portfolio,0.644,2
+bee942f1,portfolio website,0.644,2
+bee942f1,worked,0.592,2
+bee942f1,bookstore,0.542,2
+bee942f1,css,0.514,2
+bee942f1,css javascript,0.514,2
+bee942f1,html,0.514,2
+bee942f1,html css,0.514,2
+bee942f1,javascript,0.514,2
+bee942f1,git,0.513,2
+bee942f1,mongodb,0.494,2
+bee942f1,react,0.494,2
+bee942f1,react node.js,0.494,2
+c353ce6c,project,0.579,4
+c353ce6c,worked,0.579,4
+c353ce6c,python,0.512,3
+c353ce6c,college,0.404,2
+c353ce6c,contact,0.271,1
+c353ce6c,contact form,0.271,1
+c353ce6c,department,0.271,1
+c353ce6c,department pages,0.271,1
+c353ce6c,form,0.271,1
+c353ce6c,pages,0.271,1
+c353ce6c,pages contact,0.271,1
+c353ce6c,project department,0.271,1
+c353ce6c,simple,0.271,1
+c353ce6c,simple website,0.271,1
+c353ce6c,website,0.271,1
+78539efd,project,0.579,4
+78539efd,worked,0.579,4
+78539efd,python,0.512,3
+78539efd,college,0.404,2
+78539efd,contact,0.271,1
+78539efd,contact form,0.271,1
+78539efd,department,0.271,1
+78539efd,department pages,0.271,1
+78539efd,form,0.271,1
+78539efd,pages,0.271,1
+78539efd,pages contact,0.271,1
+78539efd,project department,0.271,1
+78539efd,simple,0.271,1
+78539efd,simple website,0.271,1
+78539efd,website,0.271,1

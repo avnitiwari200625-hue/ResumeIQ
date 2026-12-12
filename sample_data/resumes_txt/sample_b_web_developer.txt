@@ -1,0 +1,23 @@
+Priya Nair
+priya.nair@example.com | +91 90000 00002 | github.com/priya-demo
+
+Education
+B.E. in Information Technology, Sample College of Engineering, 2021 - 2025
+
+Technical Skills
+HTML, CSS, JavaScript, React, Node.js, Express.js, MongoDB, MySQL, Git, Bootstrap, REST API, Communication, Teamwork
+
+Projects
+Online Bookstore | React, Node.js, MongoDB
+- Developed a responsive bookstore website with user login and shopping cart.
+- Implemented REST API endpoints using Node.js and Express.js.
+- Used Git and GitHub for version control.
+Portfolio Website | HTML, CSS, JavaScript
+- Created a personal portfolio website using Bootstrap.
+- Responsible for designing the layout and writing content.
+
+Internships
+Web Development Intern, Sample Web Studio, Jan 2024 - Mar 2024
+- Worked on fixing bugs in the company website.
+- Helped with testing new features.
+- Worked on updating the landing page design.

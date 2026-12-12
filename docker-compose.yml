@@ -1,0 +1,14 @@
+services:
+  resumeiq:
+    build: .
+    container_name: resumeiq
+    ports:
+      - "8501:8501"
+    volumes:
+      # Power BI CSV files appear in ./exports on your computer
+      - ./exports:/app/exports
+      # To use Google sign-in inside Docker, create .streamlit/secrets.toml first, then uncomment:
+      # - ./.streamlit/secrets.toml:/app/.streamlit/secrets.toml:ro
+    environment:
+      - POWERBI_REPORT_URL=${POWERBI_REPORT_URL:-}
+    restart: unless-stopped

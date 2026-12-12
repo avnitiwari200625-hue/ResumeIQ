@@ -1,0 +1,11 @@
+Rohan Das
+rohan.das@example.com
+
+Skills
+Python, MS Word, hardworking, team player, quick learner
+
+Projects
+- Worked on a library management project using Python and basic file handling for the college lab.
+- Worked on a student database project as part of the second year curriculum at the college.
+- Worked on a calculator project and a small number guessing game written in Python.
+- Worked on a simple website project for the department with a few pages and a contact form.

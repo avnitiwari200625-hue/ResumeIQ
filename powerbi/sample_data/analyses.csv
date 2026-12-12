@@ -1,0 +1,7 @@
+analysis_id,resume_label,analyzed_at,career_field,quality_score,quality_rating,skill_coverage_pct,core_coverage_pct,optional_coverage_pct,skills_detected,word_count,sections_found,sections_expected
+9fee0362,Sample A,2026-12-12T04:11:28,Data Science,98.8,Strong,76.7,80.0,70.0,20,221,5,5
+62613a45,Sample A,2026-12-12T04:11:28,Machine Learning,98.8,Strong,53.3,60.0,40.0,20,221,5,5
+93f475f0,Sample B,2026-12-12T04:11:28,Web Development,72.5,Good,76.9,100.0,40.0,14,131,4,5
+bee942f1,Sample B,2026-12-12T04:11:28,Python Development,72.5,Good,23.1,25.0,20.0,14,131,4,5
+c353ce6c,Sample C,2026-12-12T04:11:28,Python Development,34.5,Needs work,7.7,12.5,0.0,2,80,2,5
+78539efd,Sample C,2026-12-12T04:11:28,Data Science,34.5,Needs work,6.7,10.0,0.0,2,80,2,5

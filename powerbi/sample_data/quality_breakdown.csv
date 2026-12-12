@@ -1,0 +1,43 @@
+analysis_id,criterion,points,max_points,pct_of_max
+9fee0362,Contact information,10.0,10,100.0
+9fee0362,Section completeness,25.0,25,100.0
+9fee0362,Project & experience descriptions,15.0,15,100.0
+9fee0362,Action verbs,15.0,15,100.0
+9fee0362,Measurable achievements,15.0,15,100.0
+9fee0362,Repetitive wording,10.0,10,100.0
+9fee0362,Length & readability,8.8,10,88.0
+62613a45,Contact information,10.0,10,100.0
+62613a45,Section completeness,25.0,25,100.0
+62613a45,Project & experience descriptions,15.0,15,100.0
+62613a45,Action verbs,15.0,15,100.0
+62613a45,Measurable achievements,15.0,15,100.0
+62613a45,Repetitive wording,10.0,10,100.0
+62613a45,Length & readability,8.8,10,88.0
+93f475f0,Contact information,10.0,10,100.0
+93f475f0,Section completeness,23.0,25,92.0
+93f475f0,Project & experience descriptions,15.0,15,100.0
+93f475f0,Action verbs,9.4,15,62.7
+93f475f0,Measurable achievements,0.0,15,0.0
+93f475f0,Repetitive wording,10.0,10,100.0
+93f475f0,Length & readability,5.1,10,51.0
+bee942f1,Contact information,10.0,10,100.0
+bee942f1,Section completeness,23.0,25,92.0
+bee942f1,Project & experience descriptions,15.0,15,100.0
+bee942f1,Action verbs,9.4,15,62.7
+bee942f1,Measurable achievements,0.0,15,0.0
+bee942f1,Repetitive wording,10.0,10,100.0
+bee942f1,Length & readability,5.1,10,51.0
+c353ce6c,Contact information,5.0,10,50.0
+c353ce6c,Section completeness,12.0,25,48.0
+c353ce6c,Project & experience descriptions,7.5,15,50.0
+c353ce6c,Action verbs,0.0,15,0.0
+c353ce6c,Measurable achievements,0.0,15,0.0
+c353ce6c,Repetitive wording,6.0,10,60.0
+c353ce6c,Length & readability,4.0,10,40.0
+78539efd,Contact information,5.0,10,50.0
+78539efd,Section completeness,12.0,25,48.0
+78539efd,Project & experience descriptions,7.5,15,50.0
+78539efd,Action verbs,0.0,15,0.0
+78539efd,Measurable achievements,0.0,15,0.0
+78539efd,Repetitive wording,6.0,10,60.0
+78539efd,Length & readability,4.0,10,40.0

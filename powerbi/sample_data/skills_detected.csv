@@ -1,0 +1,73 @@
+analysis_id,skill,category,mentions
+9fee0362,Python,Programming Languages,3
+9fee0362,R,Programming Languages,1
+9fee0362,SQL,Databases,3
+9fee0362,Machine Learning,Data Science & ML,3
+9fee0362,Pandas,Data Science & ML,3
+9fee0362,Matplotlib,Data Science & ML,2
+9fee0362,Scikit-learn,Data Science & ML,2
+9fee0362,Seaborn,Data Science & ML,2
+9fee0362,Data Analysis,Data Science & ML,1
+9fee0362,Data Visualization,Data Science & ML,1
+9fee0362,NumPy,Data Science & ML,1
+9fee0362,Statistics,Data Science & ML,1
+9fee0362,Excel,Tools & Platforms,2
+9fee0362,GitHub,Tools & Platforms,2
+9fee0362,Power BI,Tools & Platforms,2
+9fee0362,Git,Tools & Platforms,1
+9fee0362,Jupyter,Tools & Platforms,1
+9fee0362,Communication,Soft Skills,1
+9fee0362,Problem Solving,Soft Skills,1
+9fee0362,Teamwork,Soft Skills,1
+62613a45,Python,Programming Languages,3
+62613a45,R,Programming Languages,1
+62613a45,SQL,Databases,3
+62613a45,Machine Learning,Data Science & ML,3
+62613a45,Pandas,Data Science & ML,3
+62613a45,Matplotlib,Data Science & ML,2
+62613a45,Scikit-learn,Data Science & ML,2
+62613a45,Seaborn,Data Science & ML,2
+62613a45,Data Analysis,Data Science & ML,1
+62613a45,Data Visualization,Data Science & ML,1
+62613a45,NumPy,Data Science & ML,1
+62613a45,Statistics,Data Science & ML,1
+62613a45,Excel,Tools & Platforms,2
+62613a45,GitHub,Tools & Platforms,2
+62613a45,Power BI,Tools & Platforms,2
+62613a45,Git,Tools & Platforms,1
+62613a45,Jupyter,Tools & Platforms,1
+62613a45,Communication,Soft Skills,1
+62613a45,Problem Solving,Soft Skills,1
+62613a45,Teamwork,Soft Skills,1
+93f475f0,CSS,Programming Languages,2
+93f475f0,HTML,Programming Languages,2
+93f475f0,JavaScript,Programming Languages,2
+93f475f0,MongoDB,Databases,2
+93f475f0,MySQL,Databases,1
+93f475f0,Node.js,Frameworks & Libraries,3
+93f475f0,Bootstrap,Frameworks & Libraries,2
+93f475f0,Express.js,Frameworks & Libraries,2
+93f475f0,React,Frameworks & Libraries,2
+93f475f0,Git,Tools & Platforms,2
+93f475f0,GitHub,Tools & Platforms,2
+93f475f0,REST API,Tools & Platforms,2
+93f475f0,Communication,Soft Skills,1
+93f475f0,Teamwork,Soft Skills,1
+bee942f1,CSS,Programming Languages,2
+bee942f1,HTML,Programming Languages,2
+bee942f1,JavaScript,Programming Languages,2
+bee942f1,MongoDB,Databases,2
+bee942f1,MySQL,Databases,1
+bee942f1,Node.js,Frameworks & Libraries,3
+bee942f1,Bootstrap,Frameworks & Libraries,2
+bee942f1,Express.js,Frameworks & Libraries,2
+bee942f1,React,Frameworks & Libraries,2
+bee942f1,Git,Tools & Platforms,2
+bee942f1,GitHub,Tools & Platforms,2
+bee942f1,REST API,Tools & Platforms,2
+bee942f1,Communication,Soft Skills,1
+bee942f1,Teamwork,Soft Skills,1
+c353ce6c,Python,Programming Languages,3
+c353ce6c,Teamwork,Soft Skills,1
+78539efd,Python,Programming Languages,3
+78539efd,Teamwork,Soft Skills,1

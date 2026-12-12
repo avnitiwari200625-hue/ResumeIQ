@@ -1,0 +1,115 @@
+analysis_id,career_field,skill,requirement_level,status,is_detected
+9fee0362,Data Science,Python,Core,Detected,1
+9fee0362,Data Science,SQL,Core,Detected,1
+9fee0362,Data Science,Pandas,Core,Detected,1
+9fee0362,Data Science,NumPy,Core,Detected,1
+9fee0362,Data Science,Statistics,Core,Detected,1
+9fee0362,Data Science,Data Visualization,Core,Detected,1
+9fee0362,Data Science,Machine Learning,Core,Detected,1
+9fee0362,Data Science,Scikit-learn,Core,Detected,1
+9fee0362,Data Science,Data Cleaning,Core,Not detected,0
+9fee0362,Data Science,EDA,Core,Not detected,0
+9fee0362,Data Science,Matplotlib,Good to have,Detected,1
+9fee0362,Data Science,Seaborn,Good to have,Detected,1
+9fee0362,Data Science,Power BI,Good to have,Detected,1
+9fee0362,Data Science,Excel,Good to have,Detected,1
+9fee0362,Data Science,Jupyter,Good to have,Detected,1
+9fee0362,Data Science,Git,Good to have,Detected,1
+9fee0362,Data Science,Communication,Good to have,Detected,1
+9fee0362,Data Science,Tableau,Good to have,Not detected,0
+9fee0362,Data Science,TensorFlow,Good to have,Not detected,0
+9fee0362,Data Science,Feature Engineering,Good to have,Not detected,0
+62613a45,Machine Learning,Python,Core,Detected,1
+62613a45,Machine Learning,Machine Learning,Core,Detected,1
+62613a45,Machine Learning,Scikit-learn,Core,Detected,1
+62613a45,Machine Learning,Pandas,Core,Detected,1
+62613a45,Machine Learning,NumPy,Core,Detected,1
+62613a45,Machine Learning,Statistics,Core,Detected,1
+62613a45,Machine Learning,Deep Learning,Core,Not detected,0
+62613a45,Machine Learning,TensorFlow,Core,Not detected,0
+62613a45,Machine Learning,PyTorch,Core,Not detected,0
+62613a45,Machine Learning,Feature Engineering,Core,Not detected,0
+62613a45,Machine Learning,Git,Good to have,Detected,1
+62613a45,Machine Learning,Jupyter,Good to have,Detected,1
+62613a45,Machine Learning,Matplotlib,Good to have,Detected,1
+62613a45,Machine Learning,Problem Solving,Good to have,Detected,1
+62613a45,Machine Learning,Keras,Good to have,Not detected,0
+62613a45,Machine Learning,NLP,Good to have,Not detected,0
+62613a45,Machine Learning,Computer Vision,Good to have,Not detected,0
+62613a45,Machine Learning,XGBoost,Good to have,Not detected,0
+62613a45,Machine Learning,Docker,Good to have,Not detected,0
+62613a45,Machine Learning,Google Colab,Good to have,Not detected,0
+93f475f0,Web Development,HTML,Core,Detected,1
+93f475f0,Web Development,CSS,Core,Detected,1
+93f475f0,Web Development,JavaScript,Core,Detected,1
+93f475f0,Web Development,React,Core,Detected,1
+93f475f0,Web Development,Node.js,Core,Detected,1
+93f475f0,Web Development,REST API,Core,Detected,1
+93f475f0,Web Development,Git,Core,Detected,1
+93f475f0,Web Development,MongoDB,Core,Detected,1
+93f475f0,Web Development,Express.js,Good to have,Detected,1
+93f475f0,Web Development,Bootstrap,Good to have,Detected,1
+93f475f0,Web Development,MySQL,Good to have,Detected,1
+93f475f0,Web Development,Teamwork,Good to have,Detected,1
+93f475f0,Web Development,TypeScript,Good to have,Not detected,0
+93f475f0,Web Development,Tailwind CSS,Good to have,Not detected,0
+93f475f0,Web Development,PostgreSQL,Good to have,Not detected,0
+93f475f0,Web Development,Docker,Good to have,Not detected,0
+93f475f0,Web Development,Next.js,Good to have,Not detected,0
+93f475f0,Web Development,Postman,Good to have,Not detected,0
+bee942f1,Python Development,Git,Core,Detected,1
+bee942f1,Python Development,REST API,Core,Detected,1
+bee942f1,Python Development,Python,Core,Not detected,0
+bee942f1,Python Development,Django,Core,Not detected,0
+bee942f1,Python Development,Flask,Core,Not detected,0
+bee942f1,Python Development,FastAPI,Core,Not detected,0
+bee942f1,Python Development,SQL,Core,Not detected,0
+bee942f1,Python Development,Linux,Core,Not detected,0
+bee942f1,Python Development,MySQL,Good to have,Detected,1
+bee942f1,Python Development,MongoDB,Good to have,Detected,1
+bee942f1,Python Development,PostgreSQL,Good to have,Not detected,0
+bee942f1,Python Development,SQLite,Good to have,Not detected,0
+bee942f1,Python Development,Docker,Good to have,Not detected,0
+bee942f1,Python Development,Pandas,Good to have,Not detected,0
+bee942f1,Python Development,Bash,Good to have,Not detected,0
+bee942f1,Python Development,CI/CD,Good to have,Not detected,0
+bee942f1,Python Development,AWS,Good to have,Not detected,0
+bee942f1,Python Development,Problem Solving,Good to have,Not detected,0
+c353ce6c,Python Development,Python,Core,Detected,1
+c353ce6c,Python Development,Django,Core,Not detected,0
+c353ce6c,Python Development,Flask,Core,Not detected,0
+c353ce6c,Python Development,FastAPI,Core,Not detected,0
+c353ce6c,Python Development,SQL,Core,Not detected,0
+c353ce6c,Python Development,Git,Core,Not detected,0
+c353ce6c,Python Development,REST API,Core,Not detected,0
+c353ce6c,Python Development,Linux,Core,Not detected,0
+c353ce6c,Python Development,PostgreSQL,Good to have,Not detected,0
+c353ce6c,Python Development,MySQL,Good to have,Not detected,0
+c353ce6c,Python Development,SQLite,Good to have,Not detected,0
+c353ce6c,Python Development,Docker,Good to have,Not detected,0
+c353ce6c,Python Development,MongoDB,Good to have,Not detected,0
+c353ce6c,Python Development,Pandas,Good to have,Not detected,0
+c353ce6c,Python Development,Bash,Good to have,Not detected,0
+c353ce6c,Python Development,CI/CD,Good to have,Not detected,0
+c353ce6c,Python Development,AWS,Good to have,Not detected,0
+c353ce6c,Python Development,Problem Solving,Good to have,Not detected,0
+78539efd,Data Science,Python,Core,Detected,1
+78539efd,Data Science,SQL,Core,Not detected,0
+78539efd,Data Science,Pandas,Core,Not detected,0
+78539efd,Data Science,NumPy,Core,Not detected,0
+78539efd,Data Science,Statistics,Core,Not detected,0
+78539efd,Data Science,Data Visualization,Core,Not detected,0
+78539efd,Data Science,Machine Learning,Core,Not detected,0
+78539efd,Data Science,Scikit-learn,Core,Not detected,0
+78539efd,Data Science,Data Cleaning,Core,Not detected,0
+78539efd,Data Science,EDA,Core,Not detected,0
+78539efd,Data Science,Matplotlib,Good to have,Not detected,0
+78539efd,Data Science,Seaborn,Good to have,Not detected,0
+78539efd,Data Science,Power BI,Good to have,Not detected,0
+78539efd,Data Science,Tableau,Good to have,Not detected,0
+78539efd,Data Science,Excel,Good to have,Not detected,0
+78539efd,Data Science,Jupyter,Good to have,Not detected,0
+78539efd,Data Science,TensorFlow,Good to have,Not detected,0
+78539efd,Data Science,Git,Good to have,Not detected,0
+78539efd,Data Science,Feature Engineering,Good to have,Not detected,0
+78539efd,Data Science,Communication,Good to have,Not detected,0
